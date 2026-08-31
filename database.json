@@ -1,0 +1,142 @@
+{
+    "projects": [
+        {
+            "id": "zabprob",
+            "title": "ZabProb",
+            "subtitle": "Automated Probation Management System",
+            "category": "AI / Academic System",
+            "filter": "ai",
+            "icon": "fa-solid fa-graduation-cap",
+            "description": "Final Year Project developed to digitise and organize academic probation management workflows for universities.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        },
+        {
+            "id": "steel-core-gym",
+            "title": "Steel Core Gym",
+            "subtitle": "Gym SaaS Management System",
+            "category": "SaaS Platform",
+            "filter": "saas",
+            "icon": "fa-solid fa-dumbbell",
+            "description": "A complete Gym SaaS platform featuring multi-gym architecture, member management, attendance, payments, subscription plans, analytics and Excel reports.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "Firebase",
+                "JavaScript",
+                "OpenPyXL"
+            ],
+            "featured": true
+        },
+        {
+            "id": "prime-code",
+            "title": "Prime Code Solutions",
+            "subtitle": "Employee Management System",
+            "category": "Business Application",
+            "filter": "business",
+            "icon": "fa-solid fa-users-gear",
+            "description": "Employee management application with Admin and Employee dashboards, attendance, task management, leave requests, notifications, salaries and performance reports.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "Firebase",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        },
+        {
+            "id": "code-nova",
+            "title": "Code Nova",
+            "subtitle": "Full Stack Web Application",
+            "category": "Full Stack",
+            "filter": "fullstack",
+            "icon": "fa-solid fa-code",
+            "description": "A responsive full-stack web project developed with Flask, Python and modern frontend technologies.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        },
+        {
+            "id": "hf-electronics",
+            "title": "HF Electronics",
+            "subtitle": "Business Web Platform",
+            "category": "Full Stack",
+            "filter": "fullstack",
+            "icon": "fa-solid fa-microchip",
+            "description": "A Flask-based responsive business website developed with frontend and backend functionality.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        },
+        {
+            "id": "nexgen",
+            "title": "NexGen Solutions",
+            "subtitle": "Modern Web Solution",
+            "category": "Full Stack",
+            "filter": "fullstack",
+            "icon": "fa-solid fa-laptop-code",
+            "description": "A modern full-stack Flask project focused on responsive interfaces and backend integration.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        },
+        {
+            "id": "devnova",
+            "title": "DevNova",
+            "subtitle": "Developer Web Platform",
+            "category": "Full Stack",
+            "filter": "fullstack",
+            "icon": "fa-solid fa-terminal",
+            "description": "A professional Flask-powered web project designed using modern frontend and backend development techniques.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        },
+        {
+            "id": "pizzapoint",
+            "title": "PizzaPoint",
+            "subtitle": "Restaurant Web Application",
+            "category": "Business Website",
+            "filter": "business",
+            "icon": "fa-solid fa-pizza-slice",
+            "description": "A modern restaurant website featuring menu presentation, special deals, interactive sections, quick ordering and responsive UI.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "featured": true
+        }
+    ],
+    "messages": []
+}

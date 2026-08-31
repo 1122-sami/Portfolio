@@ -1,0 +1,296 @@
+{
+    "profile": {
+        "name": "Abdul Sami",
+        "title": "Full Stack Developer",
+        "subtitle": "AI Graduate | Python Flask Developer",
+        "email": "samisohail707@gmail.com",
+        "phone": "0327-5367669",
+        "location": "Rawalpindi, Pakistan",
+        "linkedin": "#",
+        "github": "#",
+        "about": "I am a BS Artificial Intelligence Graduate from SZABIST University, Islamabad, with practical experience in full-stack web development, Python, Flask, Firebase, AI and machine learning. I enjoy developing modern business applications, SaaS platforms, management systems and intelligent software solutions."
+    },
+    "education": [
+        {
+            "degree": "Bachelor of Computer Science in Artificial Intelligence",
+            "institute": "SZABIST University, Islamabad",
+            "period": "2021 - 2025"
+        },
+        {
+            "degree": "Intermediate ICS",
+            "institute": "Punjab College D9 Campus",
+            "period": "2018 - 2020"
+        },
+        {
+            "degree": "Matriculation in Computer Science",
+            "institute": "Faisal Model High School O/C",
+            "period": "2016 - 2018"
+        }
+    ],
+    "skills": {
+        "Frontend": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Responsive Design",
+            "Jinja2"
+        ],
+        "Backend": [
+            "Python",
+            "Flask",
+            "REST APIs",
+            "Authentication",
+            "CRUD Applications"
+        ],
+        "Database": [
+            "Firebase Realtime Database",
+            "Firebase Admin SDK",
+            "JSON Database"
+        ],
+        "AI / Machine Learning": [
+            "Scikit-learn",
+            "TensorFlow",
+            "Keras",
+            "OpenCV",
+            "Pandas",
+            "NumPy",
+            "NLP"
+        ],
+        "Tools": [
+            "Git",
+            "GitHub",
+            "OpenPyXL",
+            "VS Code",
+            "PyCharm"
+        ]
+    },
+    "experience": [
+        {
+            "role": "Full Stack Developer",
+            "company": "Highfive Electronotics",
+            "period": "Jan 2025 - Present",
+            "description": [
+                "Develop and maintain responsive web applications using HTML, CSS, JavaScript, Python and Flask.",
+                "Work on frontend and backend functionality, debugging, application performance and user experience.",
+                "Develop practical business solutions including dashboards, SaaS platforms and management systems."
+            ]
+        },
+        {
+            "role": "Robotics & Artificial Intelligence Instructor",
+            "company": "Faisal School - Rawalpindi",
+            "period": "Jul 2025 - Dec 2025",
+            "description": [
+                "Taught robotics, artificial intelligence and programming concepts through practical lessons.",
+                "Guided students in hands-on projects using robotics kits and basic AI tools.",
+                "Designed lesson plans and activities to make technical concepts easy and engaging."
+            ]
+        },
+        {
+            "role": "AI Engineer Intern",
+            "company": "Figment Craft Studios",
+            "period": "Jun 2024 - Sep 2024",
+            "description": [
+                "Worked on machine learning and deep learning based applications.",
+                "Developed projects related to student performance prediction, facial expression recognition and virtual assistants.",
+                "Used Python, Scikit-learn, Pandas, OpenCV, Keras, TensorFlow, CNN and LSTM."
+            ]
+        },
+        {
+            "role": "Remote NLP Intern",
+            "company": "Codex Cue Software Solution",
+            "period": "Remote Internship",
+            "description": [
+                "Worked on spam filtering, keyword extraction and recommendation systems.",
+                "Developed NLP-based applications and customer service chatbot concepts.",
+                "Gained practical experience in text processing and intelligent application development."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "id": "steel-core-gym",
+            "title": "Steel Core Gym",
+            "category": "SaaS",
+            "icon": "🏋️",
+            "short_description": "Complete Gym SaaS Management System for gym owners and administrators.",
+            "description": "A complete web-based Gym SaaS Management System designed to digitize gym operations including member management, attendance, subscription plans, payments and business analytics.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "Firebase",
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "OpenPyXL"
+            ],
+            "features": [
+                "Multi-Gym SaaS Architecture",
+                "Admin and Gym Owner Dashboards",
+                "Member Management",
+                "Attendance Tracking",
+                "Subscription Plans",
+                "Payment Management",
+                "Monthly Income Analytics",
+                "Excel Export",
+                "Email Notifications",
+                "Automatic Plan Expiry"
+            ]
+        },
+        {
+            "id": "prime-code-solutions",
+            "title": "Prime Code Solutions",
+            "category": "Management System",
+            "icon": "👨‍💼",
+            "short_description": "Employee management platform with attendance, tasks, leaves and salary modules.",
+            "description": "A complete Employee Management System providing dedicated admin and employee dashboards with attendance tracking, task management, leave requests, notifications, salary records and performance reporting.",
+            "technologies": [
+                "Python",
+                "Flask",
+                "Firebase",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "features": [
+                "Admin and Employee Login",
+                "Attendance Check-In / Check-Out",
+                "Task Assignment",
+                "Task Submission and Review",
+                "Leave Management",
+                "Notifications",
+                "Employee Status Management",
+                "Salary Generation",
+                "Salary Slips",
+                "Performance Reports"
+            ]
+        },
+        {
+            "id": "zabprob",
+            "title": "ZabProb",
+            "category": "AI / Education",
+            "icon": "🎓",
+            "short_description": "Automated Probation Management System for universities.",
+            "description": "Final Year Project designed to help universities monitor and manage students who are at academic risk or under probation.",
+            "technologies": [
+                "Python",
+                "Machine Learning",
+                "Web Development",
+                "Data Analysis"
+            ],
+            "features": [
+                "Student Performance Monitoring",
+                "Academic Risk Identification",
+                "Probation Management",
+                "Student Records",
+                "Automated Academic Analysis"
+            ]
+        },
+        {
+            "id": "pizza-point",
+            "title": "PizzaPoint",
+            "category": "Restaurant",
+            "icon": "🍕",
+            "short_description": "Restaurant and online food ordering web application.",
+            "description": "A responsive restaurant management and ordering platform developed for handling food products, customer orders and digital restaurant operations.",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python",
+                "Flask"
+            ],
+            "features": [
+                "Responsive Restaurant Website",
+                "Food Menu",
+                "Online Ordering",
+                "Order Management",
+                "Admin Features"
+            ]
+        },
+        {
+            "id": "code-nova",
+            "title": "Code Nova",
+            "category": "Business Website",
+            "icon": "💻",
+            "short_description": "Modern technology and software company website.",
+            "description": "Responsive software company website created using Flask with modern frontend design and dynamic backend functionality.",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python",
+                "Flask"
+            ],
+            "features": [
+                "Responsive UI",
+                "Service Pages",
+                "Contact System",
+                "Dynamic Flask Templates"
+            ]
+        },
+        {
+            "id": "hf-electronics",
+            "title": "HF Electronics",
+            "category": "Business Website",
+            "icon": "⚡",
+            "short_description": "Electronics and technology business web platform.",
+            "description": "A business-oriented web platform designed for an electronics and technology company using Python Flask.",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python",
+                "Flask"
+            ],
+            "features": [
+                "Modern Business Interface",
+                "Service Showcase",
+                "Responsive Design",
+                "Contact Integration"
+            ]
+        },
+        {
+            "id": "nexgen-solutions",
+            "title": "NexGen Solutions",
+            "category": "Business Website",
+            "icon": "🚀",
+            "short_description": "Professional business and technology solutions website.",
+            "description": "A modern responsive business website developed using Flask and frontend web technologies.",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python",
+                "Flask"
+            ],
+            "features": [
+                "Modern Landing Page",
+                "Services Section",
+                "Responsive Layout",
+                "Contact Integration"
+            ]
+        },
+        {
+            "id": "devnova",
+            "title": "DevNova",
+            "category": "Business Website",
+            "icon": "🌐",
+            "short_description": "Developer-focused software solutions website.",
+            "description": "Modern developer and software agency portfolio platform built using Python Flask and responsive frontend technologies.",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python",
+                "Flask"
+            ],
+            "features": [
+                "Developer Portfolio",
+                "Service Showcase",
+                "Modern UI",
+                "Responsive Design"
+            ]
+        }
+    ],
+    "messages": []
+}

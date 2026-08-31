@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Abdul Sami - Full Stack Developer, Python Flask Developer and Artificial Intelligence Graduate."
+    >
+
+    <title>
+        {% block title %}
+        Abdul Sami | Full Stack Developer
+        {% endblock %}
+    </title>
+
+
+    <!-- Google Fonts -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+<style>
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --blue:#1769ff;
+    --blue-dark:#0746c9;
+    --blue-deep:#061c44;
+
+    --blue-light:#eaf2ff;
+
+    --white:#ffffff;
+
+    --background:#f7faff;
+
+    --text:#10213b;
+
+    --muted:#65758b;
+
+    --border:rgba(23,105,255,.15);
+
+    --shadow:
+        0 20px 60px rgba(16,55,110,.12);
+
+    --blue-shadow:
+        0 16px 40px rgba(23,105,255,.28);
+
+    --radius:28px;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    background:var(--background);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+}
+
+
+h1,
+h2,
+h3,
+h4,
+.logo-text{
+
+    font-family:"Poppins",sans-serif;
+
+}
+
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+button,
+input,
+textarea{
+
+    font-family:inherit;
+
+}
+
+
+main{
+
+    min-height:70vh;
+
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.site-header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    padding:18px 5%;
+
+    z-index:9999;
+
+    transition:.35s ease;
+
+}
+
+
+.site-header.scrolled{
+
+    padding:10px 5%;
+
+    background:rgba(247,250,255,.84);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 10px 40px rgba(22,52,90,.07);
+
+}
+
+
+.navbar{
+
+    width:100%;
+
+    min-height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    padding:8px 14px 8px 20px;
+
+    background:rgba(255,255,255,.93);
+
+    border:1px solid var(--border);
+
+    border-radius:80px;
+
+    box-shadow:
+        0 18px 55px rgba(15,62,120,.13);
+
+    backdrop-filter:blur(18px);
+
+}
+
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    flex-shrink:0;
+
+}
+
+
+.logo-icon{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:grid;
+
+    place-items:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--blue),
+            var(--blue-dark)
+        );
+
+    color:#fff;
+
+    font-size:19px;
+
+    font-weight:900;
+
+    box-shadow:
+        0 10px 26px rgba(23,105,255,.34);
+
+    transition:.3s ease;
+
+}
+
+
+.logo:hover .logo-icon{
+
+    transform:
+        rotate(-8deg)
+        scale(1.07);
+
+    box-shadow:
+        0 14px 38px rgba(23,105,255,.48);
+
+}
+
+
+.logo-text{
+
+    font-size:21px;
+
+    font-weight:800;
+
+    letter-spacing:-.6px;
+
+    color:var(--blue-deep);
+
+    white-space:nowrap;
+
+}
+
+
+.logo-text span{
+
+    color:var(--blue);
+
+}
+
+
+/* NAV LINKS */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:5px;
+
+    list-style:none;
+
+    padding:5px;
+
+    border-radius:60px;
+
+    background:#f4f8ff;
+
+    border:1px solid rgba(23,105,255,.08);
+
+}
+
+
+.nav-links a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:7px;
+
+    padding:11px 15px;
+
+    border-radius:40px;
+
+    color:#45556d;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    transition:.25s ease;
+
+}
+
+
+.nav-links a i{
+
+    color:var(--blue);
+
+    transition:.25s ease;
+
+}
+
+
+.nav-links a:hover{
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--blue),
+            var(--blue-dark)
+        );
+
+    color:#fff;
+
+    transform:translateY(-1px);
+
+    box-shadow:
+        0 10px 28px rgba(23,105,255,.25);
+
+}
+
+
+.nav-links a:hover i{
+
+    color:#fff;
+
+}
+
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+.resume-btn{
+
+    min-height:47px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:9px;
+
+    padding:0 22px;
+
+    border-radius:50px;
+
+    color:#fff;
+
+    font-size:13px;
+
+    font-weight:800;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--blue),
+            var(--blue-dark)
+        );
+
+    box-shadow:
+        0 12px 28px rgba(23,105,255,.30);
+
+    transition:.3s ease;
+
+}
+
+
+.resume-btn:hover{
+
+    transform:
+        translateY(-3px)
+        scale(1.02);
+
+    box-shadow:
+        0 18px 38px rgba(23,105,255,.42);
+
+}
+
+
+.menu-btn{
+
+    display:none;
+
+    width:47px;
+
+    height:47px;
+
+    border:0;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    color:var(--blue);
+
+    background:var(--blue-light);
+
+    font-size:19px;
+
+}
+
+
+/* =========================================================
+   MOBILE PANEL
+========================================================= */
+
+.mobile-panel{
+
+    display:none;
+
+    margin-top:12px;
+
+    padding:14px;
+
+    border-radius:27px;
+
+    background:rgba(255,255,255,.98);
+
+    border:1px solid var(--border);
+
+    box-shadow:
+        0 20px 55px rgba(15,62,120,.18);
+
+}
+
+
+.mobile-panel.show{
+
+    display:block;
+
+}
+
+
+.mobile-panel a{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px 15px;
+
+    margin:3px 0;
+
+    border-radius:16px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    color:#42516a;
+
+    transition:.25s ease;
+
+}
+
+
+.mobile-panel a:hover{
+
+    background:var(--blue);
+
+    color:#fff;
+
+}
+
+
+.mobile-link-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+}
+
+
+.mobile-link-left i{
+
+    width:33px;
+
+    height:33px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:50%;
+
+    background:var(--blue-light);
+
+    color:var(--blue);
+
+}
+
+
+.mobile-panel a:hover
+.mobile-link-left i{
+
+    background:#fff;
+
+}
+
+
+/* =========================================================
+   FLASH MESSAGES
+========================================================= */
+
+.flash-container{
+
+    position:fixed;
+
+    right:25px;
+
+    top:110px;
+
+    z-index:99999;
+
+    width:min(390px,calc(100% - 40px));
+
+}
+
+
+.flash-message{
+
+    margin-bottom:12px;
+
+    padding:16px 18px;
+
+    border-radius:18px;
+
+    color:#fff;
+
+    font-weight:700;
+
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.17);
+
+    animation:
+        flashIn .4s ease;
+
+}
+
+
+.flash-message.success{
+
+    background:
+        linear-gradient(
+            135deg,
+            #119b65,
+            #0a7d50
+        );
+
+}
+
+
+.flash-message.error{
+
+    background:
+        linear-gradient(
+            135deg,
+            #e64141,
+            #b92929
+        );
+
+}
+
+
+@keyframes flashIn{
+
+    from{
+        opacity:0;
+        transform:translateX(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.portfolio-footer{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:80px 7% 28px;
+
+    background:
+        radial-gradient(
+            circle at 8% 12%,
+            rgba(23,105,255,.32),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(36,133,255,.20),
+            transparent 30%
+        ),
+        #041229;
+
+    color:#fff;
+
+}
+
+
+.footer-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:
+        1.5fr
+        1fr
+        1fr
+        1.2fr;
+
+    gap:45px;
+
+}
+
+
+.footer-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:18px;
+
+}
+
+
+.footer-logo-icon{
+
+    width:48px;
+
+    height:48px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2580ff,
+            #0755d9
+        );
+
+    box-shadow:
+        0 10px 28px rgba(29,111,255,.4);
+
+}
+
+
+.footer-brand h3{
+
+    font-size:23px;
+
+}
+
+
+.footer-brand h3 span{
+
+    color:#56a1ff;
+
+}
+
+
+.footer-brand p{
+
+    max-width:410px;
+
+    color:#b6c4d9;
+
+    font-size:14px;
+
+    line-height:1.85;
+
+}
+
+
+.footer-socials{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:22px;
+
+}
+
+
+.footer-socials a{
+
+    width:43px;
+
+    height:43px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.11);
+
+    color:#fff;
+
+    transition:.3s ease;
+
+}
+
+
+.footer-socials a:hover{
+
+    transform:translateY(-5px);
+
+    background:var(--blue);
+
+    box-shadow:
+        0 12px 30px rgba(23,105,255,.4);
+
+}
+
+
+.footer-column h4{
+
+    margin-bottom:18px;
+
+    font-size:16px;
+
+}
+
+
+.footer-column a,
+.footer-column span{
+
+    display:block;
+
+    margin-bottom:11px;
+
+    color:#b8c5d9;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+    transition:.25s ease;
+
+}
+
+
+.footer-column a:hover{
+
+    color:#62a5ff;
+
+    transform:translateX(4px);
+
+}
+
+
+.footer-contact-item{
+
+    display:flex !important;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+}
+
+
+.footer-contact-item i{
+
+    margin-top:4px;
+
+    color:#5da4ff;
+
+}
+
+
+.footer-bottom{
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top:50px;
+
+    padding-top:24px;
+
+    border-top:
+        1px solid rgba(255,255,255,.1);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    color:#8fa0b8;
+
+    font-size:13px;
+
+}
+
+
+.footer-bottom strong{
+
+    color:#fff;
+
+}
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+.back-to-top{
+
+    position:fixed;
+
+    right:23px;
+
+    bottom:23px;
+
+    width:48px;
+
+    height:48px;
+
+    border:0;
+
+    border-radius:50%;
+
+    display:grid;
+
+    place-items:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--blue),
+            var(--blue-dark)
+        );
+
+    color:#fff;
+
+    cursor:pointer;
+
+    z-index:999;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transform:translateY(10px);
+
+    transition:.3s ease;
+
+    box-shadow:
+        0 14px 34px rgba(23,105,255,.38);
+
+}
+
+
+.back-to-top.show{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+    transform:translateY(0);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1150px){
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .menu-btn{
+
+        display:grid;
+
+        place-items:center;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:
+            1fr
+            1fr;
+
+    }
+
+}
+
+
+@media(max-width:650px){
+
+    .site-header{
+
+        padding:10px 4%;
+
+    }
+
+
+    .navbar{
+
+        min-height:65px;
+
+        padding:
+            7px
+            8px
+            7px
+            13px;
+
+        border-radius:26px;
+
+    }
+
+
+    .logo-icon{
+
+        width:43px;
+
+        height:43px;
+
+    }
+
+
+    .logo-text{
+
+        font-size:18px;
+
+    }
+
+
+    .resume-btn{
+
+        display:none;
+
+    }
+
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .portfolio-footer{
+
+        padding:
+            60px
+            6%
+            25px;
+
+    }
+
+
+    .footer-bottom{
+
+        display:grid;
+
+    }
+
+}
+
+</style>
+
+
+{% block extra_css %}
+{% endblock %}
+
+</head>
+
+
+<body>
+
+
+<!-- ======================================================
+     HEADER
+====================================================== -->
+
+<header
+    class="site-header"
+    id="siteHeader"
+>
+
+<nav class="navbar">
+
+
+    <!-- Logo -->
+
+    <a
+        href="{{ url_for('home') }}#home"
+        class="logo"
+    >
+
+        <span class="logo-icon">
+
+            <i class="fa-solid fa-code"></i>
+
+        </span>
+
+        <span class="logo-text">
+
+            Abdul<span>Sami</span>
+
+        </span>
+
+    </a>
+
+
+
+    <!-- Desktop Links -->
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="{{ url_for('home') }}#home">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('home') }}#about">
+                <i class="fa-solid fa-user"></i>
+                About
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('home') }}#skills">
+                <i class="fa-solid fa-code"></i>
+                Skills
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('home') }}#experience">
+                <i class="fa-solid fa-briefcase"></i>
+                Experience
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('home') }}#projects">
+                <i class="fa-solid fa-layer-group"></i>
+                Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('home') }}#contact">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+        </li>
+
+    </ul>
+
+
+
+    <!-- Actions -->
+
+    <div class="nav-actions">
+
+        <a
+            href="{{ url_for('download_cv') }}"
+            class="resume-btn"
+        >
+
+            <i class="fa-solid fa-download"></i>
+
+            Download CV
+
+        </a>
+
+
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="Open navigation menu"
+        >
+
+            <i class="fa-solid fa-bars-staggered"></i>
+
+        </button>
+
+    </div>
+
+</nav>
+
+
+
+<!-- Mobile Navigation -->
+
+<div
+    class="mobile-panel"
+    id="mobilePanel"
+>
+
+    <a href="{{ url_for('home') }}#home">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-house"></i>
+
+            Home
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <a href="{{ url_for('home') }}#about">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-user"></i>
+
+            About Me
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <a href="{{ url_for('home') }}#skills">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-code"></i>
+
+            Skills
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <a href="{{ url_for('home') }}#experience">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            Experience
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <a href="{{ url_for('home') }}#projects">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            Projects
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <a href="{{ url_for('home') }}#contact">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            Contact
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <a href="{{ url_for('download_cv') }}">
+
+        <span class="mobile-link-left">
+
+            <i class="fa-solid fa-download"></i>
+
+            Download CV
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+</div>
+
+</header>
+
+
+<!-- ======================================================
+     FLASH MESSAGES
+====================================================== -->
+
+<div class="flash-container">
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+
+    {% for category, message in messages %}
+
+        <div class="flash-message {{ category }}">
+
+            {{ message }}
+
+        </div>
+
+    {% endfor %}
+
+{% endwith %}
+
+</div>
+
+
+
+<!-- ======================================================
+     MAIN
+====================================================== -->
+
+<main>
+
+{% block content %}
+{% endblock %}
+
+</main>
+
+
+
+<!-- ======================================================
+     FOOTER
+====================================================== -->
+
+<footer class="portfolio-footer">
+
+<div class="footer-grid">
+
+
+    <!-- Brand -->
+
+    <div class="footer-brand">
+
+        <div class="footer-logo">
+
+            <span class="footer-logo-icon">
+
+                <i class="fa-solid fa-code"></i>
+
+            </span>
+
+            <h3>
+
+                Abdul <span>Sami</span>
+
+            </h3>
+
+        </div>
+
+
+        <p>
+
+            Full Stack Developer and Artificial Intelligence
+            graduate focused on building modern, scalable and
+            user-friendly web applications using Python,
+            Flask, Firebase and modern frontend technologies.
+
+        </p>
+
+
+        <div class="footer-socials">
+
+            <!-- Replace # with your real profiles -->
+
+            <a href="#" aria-label="LinkedIn">
+
+                <i class="fa-brands fa-linkedin-in"></i>
+
+            </a>
+
+            <a href="#" aria-label="GitHub">
+
+                <i class="fa-brands fa-github"></i>
+
+            </a>
+
+            <a
+                href="mailto:samisohail707@gmail.com"
+                aria-label="Email"
+            >
+
+                <i class="fa-solid fa-envelope"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Quick Links -->
+
+    <div class="footer-column">
+
+        <h4>Quick Links</h4>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About Me</a>
+
+        <a href="#experience">Experience</a>
+
+        <a href="#projects">Projects</a>
+
+    </div>
+
+
+
+    <!-- Services -->
+
+    <div class="footer-column">
+
+        <h4>Expertise</h4>
+
+        <span>Full Stack Development</span>
+
+        <span>Python Flask</span>
+
+        <span>Firebase Integration</span>
+
+        <span>AI / ML Solutions</span>
+
+    </div>
+
+
+
+    <!-- Contact -->
+
+    <div class="footer-column">
+
+        <h4>Contact</h4>
+
+        <span class="footer-contact-item">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Rawalpindi, Pakistan
+
+        </span>
+
+
+        <a
+            href="mailto:samisohail707@gmail.com"
+            class="footer-contact-item"
+        >
+
+            <i class="fa-solid fa-envelope"></i>
+
+            samisohail707@gmail.com
+
+        </a>
+
+
+        <a
+            href="tel:+923275367669"
+            class="footer-contact-item"
+        >
+
+            <i class="fa-solid fa-phone"></i>
+
+            +92 327 5367669
+
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<div class="footer-bottom">
+
+    <p>
+
+        © <span id="currentYear"></span>
+
+        <strong>Abdul Sami</strong>.
+
+        All Rights Reserved.
+
+    </p>
+
+
+    <p>
+
+        Python • Flask • Firebase • AI • Full Stack Development
+
+    </p>
+
+</div>
+
+</footer>
+
+
+
+<!-- BACK TO TOP -->
+
+<button
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+>
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<script>
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+const siteHeader =
+    document.getElementById("siteHeader");
+
+const menuBtn =
+    document.getElementById("menuBtn");
+
+const mobilePanel =
+    document.getElementById("mobilePanel");
+
+const backToTop =
+    document.getElementById("backToTop");
+
+
+function handleScroll(){
+
+    if(window.scrollY > 40){
+
+        siteHeader.classList.add("scrolled");
+
+        backToTop.classList.add("show");
+
+    }
+
+    else{
+
+        siteHeader.classList.remove("scrolled");
+
+        backToTop.classList.remove("show");
+
+    }
+
+}
+
+
+window.addEventListener(
+    "scroll",
+    handleScroll
+);
+
+handleScroll();
+
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+if(menuBtn){
+
+    menuBtn.addEventListener(
+        "click",
+        function(){
+
+            mobilePanel.classList.toggle("show");
+
+            const icon =
+                menuBtn.querySelector("i");
+
+            if(
+                mobilePanel.classList.contains("show")
+            ){
+
+                icon.className =
+                    "fa-solid fa-xmark";
+
+            }
+
+            else{
+
+                icon.className =
+                    "fa-solid fa-bars-staggered";
+
+            }
+
+        }
+    );
+
+}
+
+
+document
+.querySelectorAll("#mobilePanel a")
+.forEach(function(link){
+
+    link.addEventListener(
+        "click",
+        function(){
+
+            mobilePanel.classList.remove("show");
+
+            if(menuBtn){
+
+                menuBtn.querySelector("i").className =
+                    "fa-solid fa-bars-staggered";
+
+            }
+
+        }
+    );
+
+});
+
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+backToTop.addEventListener(
+    "click",
+    function(){
+
+        window.scrollTo({
+
+            top:0,
+
+            behavior:"smooth"
+
+        });
+
+    }
+);
+
+
+
+/* =========================================================
+   YEAR
+========================================================= */
+
+document.getElementById(
+    "currentYear"
+).textContent =
+new Date().getFullYear();
+
+
+
+/* =========================================================
+   AUTO CLOSE FLASH
+========================================================= */
+
+setTimeout(function(){
+
+    document
+    .querySelectorAll(".flash-message")
+    .forEach(function(message){
+
+        message.style.opacity = "0";
+
+        message.style.transform =
+            "translateX(30px)";
+
+        setTimeout(function(){
+
+            message.remove();
+
+        },300);
+
+    });
+
+},4500);
+
+</script>
+
+
+{% block extra_js %}
+{% endblock %}
+
+</body>
+
+</html>
